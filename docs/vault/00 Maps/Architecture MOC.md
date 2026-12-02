@@ -44,6 +44,15 @@ Backend apps and external services.
 - [[Google Play]]
 - [[GitHub Projects]]
 
+<!-- s00:start -->
+## Current architecture docs
+- [[Architecture (C4)]]
+- [[ERD]]
+- [[API Index]]
+- [[Design System]]
+- `12 Design/Sequences/`
+<!-- s00:end -->
+
 ## Related
 - [[Plantagram MOC]]
 - [[DevOps MOC]]

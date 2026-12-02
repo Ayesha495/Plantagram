@@ -1,7 +1,7 @@
 ---
 type: "decision"
 status: "accepted"
-tags: [decision]
+tags: [decision, adr/accepted]
 ---
 # ADR-079 Minimum age 13
 

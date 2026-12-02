@@ -1,13 +1,17 @@
 ---
 type: "decision"
-status: "accepted"
-tags: [decision]
+status: "amended"
+tags: [decision, adr/amended]
 ---
 # ADR-056 StyleSheet design tokens
 
-**Status:** accepted (2026-10-27)
+**Status:** amended (decided 2026-10-27)
 
 No styling library.
+
+<!-- s00:start -->
+**Amended (2026-12-03)** by [[ADR-098 Keep HCI design system, redesign selected screens]].
+<!-- s00:end -->
 
 ## Related
 - [[Screens MOC]]

@@ -1,7 +1,7 @@
 ---
 type: "decision"
 status: "accepted"
-tags: [decision]
+tags: [decision, adr/accepted]
 ---
 # ADR-053 Gemini as LLM
 

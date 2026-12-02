@@ -1,7 +1,7 @@
 ---
 type: "decision"
 status: "accepted"
-tags: [decision]
+tags: [decision, adr/accepted]
 ---
 # ADR-008 Points and badges only
 

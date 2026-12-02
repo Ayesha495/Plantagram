@@ -2,9 +2,11 @@
 type: "feature"
 phase: 9
 area: "dropped"
-status: "dropped"
+status: "backlog"
 doc_id: "F-12 (original)"
-tags: [feature]
+epic: "E3 AI Suite"
+moscow: "wont"
+tags: [feature, status/backlog, moscow/wont]
 ---
 # Human Botanist Consultations
 
@@ -20,6 +22,11 @@ Real botanist accounts, queue and history. Replaced by the AI Botanist.
 
 ### Decisions
 - [[ADR-004 AI Botanist only]]
+
+<!-- s00:start -->
+## Scope (2026-12-03)
+**Epic:** [[E3 AI Suite]] · Moved to the backlog in the 2026-12-03 re-plan (not in this release). See [[Scope (MoSCoW)]].
+<!-- s00:end -->
 
 ## Related
 - [[Features MOC]]

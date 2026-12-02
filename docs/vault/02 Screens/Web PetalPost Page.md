@@ -3,7 +3,9 @@ type: "screen"
 platform: "web"
 phase: 6
 new_design: false
-tags: [screen]
+design: "web-reference"
+status: "reference"
+tags: [screen, status/reference]
 ---
 # Web PetalPost Page
 
@@ -12,6 +14,11 @@ tags: [screen]
 **Phase:** [[Phase 6 - Social]]
 
 Stories + feed.
+
+<!-- s00:start -->
+## Build plan (2026-12-03)
+There's no web app ([[ADR-084 Android only via EAS]]). This design is a visual reference for the mobile screens only.
+<!-- s00:end -->
 
 ## Related
 - [[Screens MOC]]

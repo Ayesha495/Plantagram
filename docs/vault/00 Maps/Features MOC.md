@@ -51,5 +51,9 @@ Every feature with its doc ID, phase and status.
 - [[Trending Plants]]
 - [[Weather Alerts]]
 
+<!-- s00:start -->
+Scope, MoSCoW and sprints: [[Scope (MoSCoW)]] · [[Epics MOC]].
+<!-- s00:end -->
+
 ## Related
 - [[Plantagram MOC]]

@@ -3,7 +3,9 @@ type: "screen"
 platform: "mobile"
 phase: 2
 new_design: false
-tags: [screen]
+design: "backlog"
+status: "backlog"
+tags: [screen, status/backlog, design/backlog]
 ---
 # Share Profile Screen
 
@@ -12,6 +14,12 @@ tags: [screen]
 **Phase:** [[Phase 2 - App Foundation]]
 
 QR code + social share.
+
+<!-- s00:start -->
+## Build plan (2026-12-03)
+Not in this release.
+- Figma frame: find in [[Figma Frame Index]] when the sprint starts
+<!-- s00:end -->
 
 ## Related
 - [[Screens MOC]]

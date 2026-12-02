@@ -1,13 +1,17 @@
 ---
 type: "decision"
-status: "accepted"
-tags: [decision]
+status: "superseded"
+tags: [decision, adr/superseded]
 ---
 # ADR-019 Curated core plus Trefle
 
-**Status:** accepted (2026-10-27)
+**Status:** superseded (decided 2026-10-27)
 
 ~150-300 curated plants + Trefle long tail.
+
+<!-- s00:start -->
+**Superseded (2026-12-03)** by [[ADR-089 Curated plant fixture generated with Gemini]].
+<!-- s00:end -->
 
 ## Related
 - [[Plant Database]]

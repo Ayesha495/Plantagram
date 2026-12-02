@@ -1,13 +1,17 @@
 ---
 type: "decision"
-status: "accepted"
-tags: [decision]
+status: "superseded"
+tags: [decision, adr/superseded]
 ---
 # ADR-082 Build order
 
-**Status:** accepted (2026-10-27)
+**Status:** superseded (decided 2026-10-27)
 
 Platform -> foundation -> care -> AI -> game -> social -> content -> staff -> launch.
+
+<!-- s00:start -->
+**Superseded (2026-12-03)** by [[ADR-087 One-day micro-sprints, feature-first]].
+<!-- s00:end -->
 
 ## Related
 - [[Roadmap MOC]]

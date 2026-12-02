@@ -1,13 +1,17 @@
 ---
 type: "decision"
-status: "accepted"
-tags: [decision]
+status: "superseded"
+tags: [decision, adr/superseded]
 ---
 # ADR-031 Meetups at launch
 
-**Status:** accepted (2026-10-27)
+**Status:** superseded (decided 2026-10-27)
 
 Level 2+ hosts, group chat.
+
+<!-- s00:start -->
+**Superseded (2026-12-03)** by [[ADR-094 Social scope without stories and meetups]].
+<!-- s00:end -->
 
 ## Related
 - [[Meetups]]

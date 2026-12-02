@@ -3,7 +3,10 @@ type: "screen"
 platform: "mobile"
 phase: 5
 new_design: false
-tags: [screen]
+design: "keep"
+status: "todo"
+sprint: "S06"
+tags: [screen, status/todo, design/keep]
 ---
 # Streak Calendar Screen
 
@@ -12,6 +15,13 @@ tags: [screen]
 **Phase:** [[Phase 5 - Gamification]]
 
 '23 Days Streaks!' + monthly leaf calendar.
+
+<!-- s00:start -->
+## Build plan (2026-12-03)
+Build close to Figma, using [[Design System]] tokens.
+- Figma frame: find in [[Figma Frame Index]] when the sprint starts
+- Sprint: [[S06]]
+<!-- s00:end -->
 
 ## Related
 - [[Screens MOC]]

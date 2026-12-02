@@ -17,5 +17,9 @@ Build phases, one branch + PR each.
 - [[Phase 8 - Staff Dashboard]]
 - [[Phase 9 - Launch Hardening]]
 
+<!-- s00:start -->
+**Superseded (2026-12-03):** the phases below are historical. The live plan is [[Sprints MOC]].
+<!-- s00:end -->
+
 ## Related
 - [[Plantagram MOC]]

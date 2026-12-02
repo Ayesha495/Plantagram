@@ -87,5 +87,28 @@ Architecture/product decisions from the planning interview.
 - [[ADR-081 Package name]]
 - [[ADR-082 Build order]]
 
+<!-- s00:start -->
+## 2026-12-03 re-plan
+- [[ADR-083 Portfolio project with real-world quality]] (accepted)
+- [[ADR-084 Android only via EAS]] (accepted)
+- [[ADR-085 Render and Neon hosting]] (accepted)
+- [[ADR-086 Scheduled jobs via GitHub Actions cron]] (proposed)
+- [[ADR-087 One-day micro-sprints, feature-first]] (accepted)
+- [[ADR-088 Unfold-themed Django admin as staff dashboard]] (accepted)
+- [[ADR-089 Curated plant fixture generated with Gemini]] (accepted)
+- [[ADR-090 DMs stored in Postgres, broadcast via Supabase Realtime]] (accepted)
+- [[ADR-091 Google sign-in plus password reset, no mandatory verification]] (accepted)
+- [[ADR-092 Local reminders plus Expo Push]] (accepted)
+- [[ADR-093 Seven league tiers]] (accepted)
+- [[ADR-094 Social scope without stories and meetups]] (accepted)
+- [[ADR-095 Gamification without challenges and cosmetics]] (accepted)
+- [[ADR-096 Account deletion with grace, export deferred]] (accepted)
+- [[ADR-097 Vault as sprint memory, Mermaid diagrams]] (accepted)
+- [[ADR-098 Keep HCI design system, redesign selected screens]] (accepted)
+- [[ADR-099 Rule-based recommendations and city trending kept]] (accepted)
+
+Superseded, amended and deferred older ADRs are tagged `adr/superseded`, `adr/amended` and `adr/deferred`.
+<!-- s00:end -->
+
 ## Related
 - [[Plantagram MOC]]

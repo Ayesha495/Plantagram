@@ -4,19 +4,24 @@ tags: [map]
 ---
 # Plantagram MOC
 
-Plantagram is a gamified plant-growth tracker with a community (PetalPost), for web + Android, on a zero budget.
+AI-powered plant care + gamification + community, **Android only**, zero budget. A portfolio project ([[ADR-083 Portfolio project with real-world quality]]). Re-planned on 2026-12-03.
 
-Open **Graph view** (Ctrl/Cmd+G) to see how everything connects. Colours: features green, screens teal, user flows amber, backend blue, services purple, platform red, decisions grey, roadmap orange, personas pink.
+> **Start every sprint session here:** read this note, then the latest note in [[Sprints MOC]].
 
-- Spec: `PlantagramWITH_VALIDATION[1].docx` (repo root)
-- Plan: phases, stack and decisions are mirrored here
+## Product
+- [[Vision]] · [[Scope (MoSCoW)]] · [[Glossary]] · [[Personas MOC]]
+## Requirements
+- [[Epics MOC]] → [[Features MOC]] (user stories + AC) → [[Screens MOC]] · [[User Flows MOC]]
+## Design and architecture
+- [[Design System]] · [[Figma Frame Index]] · [[Architecture (C4)]] · [[ERD]] · [[API Index]] · [[Architecture MOC]]
+- Sequences: [[Auth and Google sign-in]] · [[Identify plant, disease or pest]] · [[Botanist chat]] · [[Direct message]] · [[Push notification fan-out]] · [[Scheduled jobs and league reset]]
+## Decisions
+- [[Decisions MOC]] (ADR-083+ are the current re-plan)
+## Delivery
+- [[Sprints MOC]] · [[Definition of Done]] · [[Test Plan]] · [[Risk Log]] · [[Environments]] · [[DevOps MOC]]
+
+## Graph view legend
+Colours by folder/tag: epics **gold**, features **red (must) / orange (should) / yellow (could)**, screens **teal**, user flows **amber**, backend **blue**, services **purple**, platform **pink**, decisions **slate**, sprints **cyan**, design docs **indigo**, product **green**. Backlog, superseded and deferred notes are **grey**. Filter tips: `tag:#status/todo`, `-tag:#status/backlog`, `tag:#moscow/must`.
 
 ## Related
-- [[Features MOC]]
-- [[Screens MOC]]
-- [[User Flows MOC]]
-- [[Architecture MOC]]
-- [[DevOps MOC]]
 - [[Roadmap MOC]]
-- [[Decisions MOC]]
-- [[Personas MOC]]

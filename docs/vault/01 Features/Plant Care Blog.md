@@ -2,15 +2,18 @@
 type: "feature"
 phase: 7
 area: "content"
-status: "planned"
+status: "todo"
 doc_id: "F-16"
-tags: [feature]
+epic: "E6 Content and Places"
+moscow: "could"
+sprints: ["S08"]
+tags: [feature, status/todo, moscow/could]
 ---
 # Plant Care Blog
 
 **Doc ID:** F-16  
 **Phase:** [[Phase 7 - Meetups Content Places]]  
-**Status:** planned
+**Status:** todo
 
 User submissions -> moderator approval -> publish; Top 5 trending; articles.
 
@@ -28,6 +31,16 @@ User submissions -> moderator approval -> publish; Top 5 trending; articles.
 
 ### Decisions
 - [[ADR-025 Blog submissions with approval]]
+
+<!-- s00:start -->
+## Scope (2026-12-03)
+**Epic:** [[E6 Content and Places]] · **MoSCoW:** could · **Sprints:** [[S08]]
+
+## User stories
+- [ ] **US-PLA-1** As a user I want to read and submit plant care articles.
+    - AC: Submitted articles start as pending; staff approve or reject them in admin; approved ones are listed.
+    - AC: Authors earn points when an article is approved.
+<!-- s00:end -->
 
 ## Related
 - [[Features MOC]]

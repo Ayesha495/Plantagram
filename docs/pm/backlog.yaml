@@ -1,0 +1,257 @@
+# Sprint backlog, generated from the Obsidian vault in S00 (2026-12-03).
+# Task format: [title, story points, priority, area]. 'phase' = sprint index.
+# NOTE: scripts/pm/seed_github_project.py still assumes the old 10-phase, 14-day layout; update it before re-seeding.
+sprint_length_days: 1
+first_sprint_start: '2026-12-03'
+sprint_1_phases:
+- 0
+source: Generated from docs/vault (S00, 2026-12-03). The vault is the source of truth.
+epics:
+- phase: 0
+  sprint: S00
+  title: S00 - Vault, SDLC docs and design system
+  tasks:
+  - - Re-plan interview and vault rebuild (scope, stories, C4, ERD, ADRs)
+    - 5
+    - P0
+    - platform
+  - - Design tokens and Figma frame index
+    - 2
+    - P0
+    - design
+- phase: 1
+  sprint: S01
+  title: S01 - Platform and backend foundation
+  tasks:
+  - - UTF-8 requirements, env settings, /healthz, Dockerfile
+    - 2
+    - P0
+    - platform
+  - - Render blueprint + Neon database
+    - 2
+    - P0
+    - platform
+  - - 'GitHub Actions CI: ruff, pytest, eslint, tsc'
+    - 2
+    - P0
+    - platform
+  - - Accounts and Profile
+    - 3
+    - P0
+    - backend
+  - - Account Deletion and Export
+    - 3
+    - P1
+    - backend
+  - - Staff Dashboard
+    - 3
+    - P1
+    - staff
+- phase: 2
+  sprint: S02
+  title: S02 - App shell and UI kit
+  tasks:
+  - - Fill empty routes, auth guard, EXPO_PUBLIC_API_URL
+    - 2
+    - P0
+    - app
+  - - Theme tokens, fonts and UI kit components
+    - 5
+    - P0
+    - design
+  - - TanStack Query + Zustand + i18next (EN/UR, RTL)
+    - 3
+    - P0
+    - app
+  - - Accounts and Profile (part 2)
+    - 3
+    - P0
+    - backend
+  - - Onboarding
+    - 3
+    - P0
+    - backend
+  - - Localization
+    - 3
+    - P1
+    - platform
+- phase: 3
+  sprint: S03
+  title: S03 - Plants and My Plants
+  tasks:
+  - - Plant Database
+    - 3
+    - P0
+    - app
+  - - My Plants
+    - 3
+    - P0
+    - app
+- phase: 4
+  sprint: S04
+  title: S04 - Care loop and Home
+  tasks:
+  - - Care Schedules
+    - 3
+    - P0
+    - app
+  - - Care Reminders
+    - 3
+    - P0
+    - app
+  - - Home Dashboard
+    - 3
+    - P0
+    - app
+  - - Growth Tracker
+    - 3
+    - P1
+    - app
+  - - Weather Alerts
+    - 3
+    - P1
+    - app
+  - - Seasonal Tips
+    - 3
+    - P1
+    - app
+  - - Personalized Recommendations
+    - 3
+    - P2
+    - app
+  - - Trending Plants
+    - 3
+    - P2
+    - app
+- phase: 5
+  sprint: S05
+  title: S05 - AI suite
+  tasks:
+  - - Plant Identification
+    - 3
+    - P0
+    - ai
+  - - Disease Identification
+    - 3
+    - P0
+    - ai
+  - - Pest Identification
+    - 3
+    - P0
+    - ai
+  - - AI Botanist
+    - 3
+    - P0
+    - ai
+  - - AI Daily Caps
+    - 3
+    - P0
+    - ai
+- phase: 6
+  sprint: S06
+  title: S06 - Gamification
+  tasks:
+  - - Petal Points
+    - 3
+    - P1
+    - gamification
+  - - Streaks
+    - 3
+    - P1
+    - gamification
+  - - Levels
+    - 3
+    - P1
+    - gamification
+  - - Leagues
+    - 3
+    - P1
+    - gamification
+  - - Achievements
+    - 3
+    - P1
+    - gamification
+- phase: 7
+  sprint: S07
+  title: S07 - Social I
+  tasks:
+  - - PetalPost
+    - 3
+    - P0
+    - social
+  - - Reactions and Comments
+    - 3
+    - P0
+    - social
+  - - Notifications
+    - 3
+    - P0
+    - social
+  - - Moderation
+    - 3
+    - P1
+    - social
+- phase: 8
+  sprint: S08
+  title: S08 - Social II and content
+  tasks:
+  - - Direct Messages
+    - 3
+    - P1
+    - social
+  - - Gardening Journal
+    - 3
+    - P2
+    - content
+  - - Plant Care Blog
+    - 3
+    - P2
+    - content
+  - - Staff Dashboard (part 2)
+    - 3
+    - P1
+    - staff
+- phase: 9
+  sprint: S09
+  title: S09 - Places and account
+  tasks:
+  - - Accounts and Profile (part 3)
+    - 3
+    - P0
+    - backend
+  - - Account Deletion and Export (part 2)
+    - 3
+    - P1
+    - backend
+  - - Localization (part 2)
+    - 3
+    - P1
+    - platform
+  - - Nearby Nurseries
+    - 3
+    - P2
+    - content
+- phase: 10
+  sprint: S10
+  title: S10 - Release
+  tasks:
+  - - 'Maestro E2E: signup, add plant, identify'
+    - 3
+    - P0
+    - launch
+  - - Security review and rate limits
+    - 2
+    - P0
+    - launch
+  - - Performance and accessibility pass
+    - 2
+    - P1
+    - launch
+  - - App icon, splash, EAS preview build
+    - 2
+    - P0
+    - launch
+  - - README, screenshots and portfolio write-up
+    - 2
+    - P0
+    - launch

@@ -1,0 +1,128 @@
+{
+  "collapse-filter": false,
+  "search": "-path:\"14 Templates\"",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#status/backlog OR tag:#status/superseded OR tag:#status/deferred OR tag:#adr/superseded OR tag:#adr/deferred OR tag:#status/reference",
+      "color": {
+        "a": 1,
+        "rgb": 6052956
+      }
+    },
+    {
+      "query": "path:\"10 Epics\"",
+      "color": {
+        "a": 1,
+        "rgb": 14726144
+      }
+    },
+    {
+      "query": "path:\"01 Features\" tag:#moscow/must",
+      "color": {
+        "a": 1,
+        "rgb": 15026253
+      }
+    },
+    {
+      "query": "path:\"01 Features\" tag:#moscow/should",
+      "color": {
+        "a": 1,
+        "rgb": 16214805
+      }
+    },
+    {
+      "query": "path:\"01 Features\" tag:#moscow/could",
+      "color": {
+        "a": 1,
+        "rgb": 16765503
+      }
+    },
+    {
+      "query": "path:\"02 Screens\"",
+      "color": {
+        "a": 1,
+        "rgb": 1222036
+      }
+    },
+    {
+      "query": "path:\"03 User Flows\"",
+      "color": {
+        "a": 1,
+        "rgb": 16757284
+      }
+    },
+    {
+      "query": "path:\"04 Backend\"",
+      "color": {
+        "a": 1,
+        "rgb": 4088797
+      }
+    },
+    {
+      "query": "path:\"05 Services\"",
+      "color": {
+        "a": 1,
+        "rgb": 9326278
+      }
+    },
+    {
+      "query": "path:\"06 Platform\"",
+      "color": {
+        "a": 1,
+        "rgb": 14041247
+      }
+    },
+    {
+      "query": "path:\"07 Decisions\"",
+      "color": {
+        "a": 1,
+        "rgb": 7241622
+      }
+    },
+    {
+      "query": "path:\"11 Sprints\"",
+      "color": {
+        "a": 1,
+        "rgb": 369346
+      }
+    },
+    {
+      "query": "path:\"12 Design\" OR path:\"13 Quality\"",
+      "color": {
+        "a": 1,
+        "rgb": 5987286
+      }
+    },
+    {
+      "query": "path:\"00 Product\" OR path:\"09 Personas\"",
+      "color": {
+        "a": 1,
+        "rgb": 3187820
+      }
+    },
+    {
+      "query": "path:\"00 Maps\"",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.2,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.45,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 220,
+  "scale": 1,
+  "close": false
+}

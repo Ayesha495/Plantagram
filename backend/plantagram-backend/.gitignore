@@ -24,3 +24,9 @@ staticfiles/
 
 # Environment
 .env
+# Tooling
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/

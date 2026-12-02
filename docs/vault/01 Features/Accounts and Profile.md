@@ -2,18 +2,18 @@
 type: "feature"
 phase: 2
 area: "app"
-status: "todo"
+status: "in-progress"
 doc_id: "F-17"
 epic: "E1 Auth and Onboarding"
 moscow: "must"
 sprints: ["S01", "S02", "S09"]
-tags: [feature, status/todo, moscow/must]
+tags: [feature, status/in-progress, moscow/must]
 ---
 # Accounts and Profile
 
 **Doc ID:** F-17  
 **Phase:** [[Phase 2 - App Foundation]]  
-**Status:** todo
+**Status:** in-progress
 
 Signup (name, @username, email, password), login by username or email + Google, email verification, password reset, edit profile, private account, QR share.
 
@@ -67,6 +67,10 @@ Signup (name, @username, email, password), login by username or email + Google, 
     - AC: The photo is uploaded to Cloudinary through a signed upload.
     - AC: Changes show immediately in the profile header.
 <!-- s00:end -->
+
+## Progress
+- **S01 (API):** US-ACC-1 signup, US-ACC-2 login by username or email with the 5-failures/min throttle, US-ACC-3 Google ID token verify and link/create (`is_new`), and US-ACC-4 reset through Brevo SMTP (1 h single-use token, same response for unknown emails) are built and tested in `users/tests.py`. `GET/PATCH /api/me/` covers the US-ACC-5 fields except the photo upload.
+- **Open:** the screens and device AC ([[S02]]), the Cloudinary signed upload for US-ACC-5 ([[S09]]), and the Google client IDs and Brevo key in Render.
 
 ## Related
 - [[Features MOC]]

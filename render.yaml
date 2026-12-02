@@ -1,0 +1,44 @@
+# Render Blueprint (ADR-085): one Docker web service on the free plan.
+# The database is Neon (external), so DATABASE_URL is entered in the dashboard.
+services:
+  - type: web
+    name: plantagram-api
+    runtime: docker
+    plan: free
+    region: frankfurt
+    rootDir: backend/plantagram-backend
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/healthz/
+    autoDeploy: true
+    buildFilter:
+      paths:
+        - backend/**
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: JOB_TOKEN
+        generateValue: true
+      - key: DEBUG
+        value: "False"
+      - key: ALLOWED_HOSTS
+        value: localhost,127.0.0.1
+      - key: WEB_CONCURRENCY
+        value: "2"
+      - key: EMAIL_BACKEND
+        value: django.core.mail.backends.smtp.EmailBackend
+      # Set these in the Render dashboard (never committed):
+      - key: DATABASE_URL
+        sync: false
+      - key: GOOGLE_OAUTH_CLIENT_IDS
+        sync: false
+      - key: BREVO_SMTP_USER
+        sync: false
+      - key: BREVO_SMTP_PASSWORD
+        sync: false
+      - key: DEFAULT_FROM_EMAIL
+        sync: false
+      - key: CORS_ALLOWED_ORIGINS
+        sync: false
+      - key: TREFLE_API_KEY
+        sync: false

@@ -17,7 +17,7 @@ export interface LoginData {
 }
 
 export interface AuthResponse {
-  message: string;
+  is_new?: boolean;
   user: User;
   tokens: {
     access: string;
@@ -86,7 +86,7 @@ export const authService = {
   // Get current user profile
   async getProfile(): Promise<User> {
     try {
-      const response = await api.get<User>('/auth/profile/');
+      const response = await api.get<User>('/me/');
       await storage.saveUser(response.data);
       return response.data;
     } catch (error: any) {

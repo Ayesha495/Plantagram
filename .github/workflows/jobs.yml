@@ -1,0 +1,34 @@
+name: Scheduled jobs
+
+# Render's free tier has no cron, so GitHub Actions calls token-protected
+# endpoints (ADR-086). Needs repo secrets API_BASE_URL and JOB_TOKEN.
+on:
+  schedule:
+    - cron: "30 2 * * *" # daily 02:30 UTC
+  workflow_dispatch:
+    inputs:
+      job:
+        description: Job to run
+        required: true
+        default: purge-deleted
+        type: choice
+        options: [purge-deleted]
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      API_BASE_URL: ${{ secrets.API_BASE_URL }}
+      JOB_TOKEN: ${{ secrets.JOB_TOKEN }}
+    steps:
+      - name: Skip when secrets are not configured
+        if: env.API_BASE_URL == '' || env.JOB_TOKEN == ''
+        run: echo "::notice::API_BASE_URL or JOB_TOKEN secret missing; nothing to do."
+      - name: Run job
+        if: env.API_BASE_URL != '' && env.JOB_TOKEN != ''
+        run: |
+          job="${{ inputs.job || 'purge-deleted' }}"
+          # Render free services sleep; the first request wakes them (allow ~60 s).
+          curl --fail-with-body --silent --show-error --retry 3 --retry-delay 20 --max-time 90 \
+            -X POST -H "Authorization: Bearer ${JOB_TOKEN}" \
+            "${API_BASE_URL%/}/api/internal/jobs/${job}/"

@@ -92,7 +92,7 @@ Architecture/product decisions from the planning interview.
 - [[ADR-083 Portfolio project with real-world quality]] (accepted)
 - [[ADR-084 Android only via EAS]] (accepted)
 - [[ADR-085 Render and Neon hosting]] (accepted)
-- [[ADR-086 Scheduled jobs via GitHub Actions cron]] (proposed)
+- [[ADR-086 Scheduled jobs via GitHub Actions cron]] (accepted)
 - [[ADR-087 One-day micro-sprints, feature-first]] (accepted)
 - [[ADR-088 Unfold-themed Django admin as staff dashboard]] (accepted)
 - [[ADR-089 Curated plant fixture generated with Gemini]] (accepted)
@@ -106,6 +106,7 @@ Architecture/product decisions from the planning interview.
 - [[ADR-097 Vault as sprint memory, Mermaid diagrams]] (accepted)
 - [[ADR-098 Keep HCI design system, redesign selected screens]] (accepted)
 - [[ADR-099 Rule-based recommendations and city trending kept]] (accepted)
+- [[ADR-100 Auth tokens, login throttle and grace-period restore]] (accepted, S01)
 
 Superseded, amended and deferred older ADRs are tagged `adr/superseded`, `adr/amended` and `adr/deferred`.
 <!-- s00:end -->

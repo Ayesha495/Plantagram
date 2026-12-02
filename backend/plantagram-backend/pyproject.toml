@@ -1,0 +1,18 @@
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+python_files = ["tests.py", "test_*.py"]
+addopts = "-q --cov=. --cov-report=term-missing:skip-covered"
+filterwarnings = ["ignore:No directory at:UserWarning"]
+
+[tool.coverage.run]
+omit = [".venv/*", "*/migrations/*", "manage.py", "config/asgi.py", "config/wsgi.py", "*/tests/*", "*/tests.py", "conftest.py"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+extend-exclude = ["migrations", ".venv", "venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "DJ"]
+# E501: the formatter owns line length. DJ001: legacy nullable strings, cleaned up with the S03 plant rework.
+ignore = ["E501", "DJ001"]

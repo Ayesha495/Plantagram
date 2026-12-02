@@ -1,5 +1,5 @@
 import api from './api';
-import { Plant, PlantDetail, PlantListResponse, Category } from '../types/plant';
+import { PlantDetail, PlantListResponse, Category } from '../types/plant';
 
 export const plantService = {
   /**

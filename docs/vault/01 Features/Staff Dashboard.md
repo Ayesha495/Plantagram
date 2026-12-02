@@ -2,18 +2,18 @@
 type: "feature"
 phase: 8
 area: "staff"
-status: "todo"
+status: "in-progress"
 doc_id: "-"
 epic: "E7 Staff and Admin"
 moscow: "should"
 sprints: ["S01", "S08"]
-tags: [feature, status/todo, moscow/should]
+tags: [feature, status/in-progress, moscow/should]
 ---
 # Staff Dashboard
 
 **Doc ID:** -  
 **Phase:** [[Phase 8 - Staff Dashboard]]  
-**Status:** todo
+**Status:** in-progress
 
 Role-gated web dashboard: reports, blog review, plants, tips, challenges, nurseries, cosmetics, AI caps, roles, stats.
 
@@ -44,6 +44,10 @@ Role-gated web dashboard: reports, blog review, plants, tips, challenges, nurser
     - AC: Django admin with the Unfold theme; staff-only.
     - AC: Actions: resolve reports, approve blogs, edit plants, tips, badges and AI caps; a dashboard of key stats.
 <!-- s00:end -->
+
+## Progress
+- **S01:** django-unfold theme with the forest/leaf palette, a sidebar (Users, Plants), a themed Users admin (push-token inline, *Restore accounts* action) and a themed Plants admin. Staff-only.
+- **Open:** report, blog, tips, badges and AI-cap actions and the stats dashboard ([[S08]]).
 
 ## Related
 - [[Features MOC]]
